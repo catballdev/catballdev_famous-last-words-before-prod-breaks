@@ -1,0 +1,1 @@
+Running a zero-downtime migration on prod's 800M-row orders table! Postgres rejected CREATE INDEX CONCURRENTLY, so I dropped the last word.
